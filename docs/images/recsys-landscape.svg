@@ -1,0 +1,89 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 720" font-family="Segoe UI, Helvetica, Arial, sans-serif">
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#475569"/></marker></defs>
+<rect width="1200" height="720" fill="#ffffff"/>
+<text x="30" y="42" font-size="24" font-weight="700" fill="#0f172a">Recommender Systems Landscape · from simple to sophisticated</text>
+<text x="30" y="68" font-size="14" fill="#64748b">How each chapter notebook fits into the bigger picture</text>
+<rect x="30" y="90" width="1140" height="78" rx="10" fill="#f8fafc" stroke="#cbd5e1"/>
+<text x="50" y="114" font-size="12" font-weight="700" letter-spacing="1.2" fill="#334155">DATA SIGNALS USED</text>
+<text x="50" y="138" font-size="13" font-weight="700" fill="#0f172a">Transactions</text>
+<text x="50" y="156" font-size="12" fill="#64748b">orders, quantities, dates</text>
+<text x="274" y="138" font-size="13" font-weight="700" fill="#0f172a">Item metadata</text>
+<text x="274" y="156" font-size="12" fill="#64748b">text, category, brand</text>
+<text x="498" y="138" font-size="13" font-weight="700" fill="#0f172a">Interactions</text>
+<text x="498" y="156" font-size="12" fill="#64748b">who bought what</text>
+<text x="722" y="138" font-size="13" font-weight="700" fill="#0f172a">User attributes</text>
+<text x="722" y="156" font-size="12" fill="#64748b">age, gender, segment</text>
+<text x="946" y="138" font-size="13" font-weight="700" fill="#0f172a">Relationships</text>
+<text x="946" y="156" font-size="12" fill="#64748b">customer–order–product</text>
+<rect x="30" y="190" width="267" height="200" rx="12" fill="#eff6ff" stroke="#2563eb" stroke-width="1.6"/>
+<rect x="46" y="206" width="74" height="24" rx="12" fill="#2563eb"/>
+<text x="83.0" y="223" text-anchor="middle" font-size="12" font-weight="700" fill="#ffffff">Ch. 1</text>
+<text x="46" y="258" font-size="18" font-weight="700" fill="#0f172a">Rule-based</text>
+<text x="46" y="280" font-size="12.5" font-weight="600" fill="#2563eb">Popularity &amp; Buy Again</text>
+<text x="46" y="310" font-size="12.5" fill="#334155">Global, country and monthly</text>
+<text x="46" y="328" font-size="12.5" fill="#334155">bestsellers; re-order suggestions</text>
+<text x="46" y="374" font-size="11.5" fill="#64748b" font-style="italic">pandas · seaborn</text>
+<rect x="321" y="190" width="267" height="200" rx="12" fill="#eff6ff" stroke="#2563eb" stroke-width="1.6"/>
+<rect x="337" y="206" width="74" height="24" rx="12" fill="#2563eb"/>
+<text x="374.0" y="223" text-anchor="middle" font-size="12" font-weight="700" fill="#ffffff">Ch. 2</text>
+<text x="337" y="258" font-size="18" font-weight="700" fill="#0f172a">Association rules</text>
+<text x="337" y="280" font-size="12.5" font-weight="600" fill="#2563eb">Market Basket Analysis</text>
+<text x="337" y="310" font-size="12.5" fill="#334155">“Frequently bought together” with</text>
+<text x="337" y="328" font-size="12.5" fill="#334155">Apriori; EDA of orders</text>
+<text x="337" y="374" font-size="11.5" fill="#64748b" font-style="italic">mlxtend · networkx</text>
+<rect x="612" y="190" width="267" height="200" rx="12" fill="#ecfdf5" stroke="#059669" stroke-width="1.6"/>
+<rect x="628" y="206" width="74" height="24" rx="12" fill="#059669"/>
+<text x="665.0" y="223" text-anchor="middle" font-size="12" font-weight="700" fill="#ffffff">Ch. 3</text>
+<text x="628" y="258" font-size="18" font-weight="700" fill="#0f172a">Content-based</text>
+<text x="628" y="280" font-size="12.5" font-weight="600" fill="#059669">Item similarity from text</text>
+<text x="628" y="310" font-size="12.5" fill="#334155">Count vectors, TF-IDF, Word2Vec,</text>
+<text x="628" y="328" font-size="12.5" fill="#334155">fastText, GloVe + cosine similarity</text>
+<text x="628" y="374" font-size="11.5" fill="#64748b" font-style="italic">scikit-learn · gensim</text>
+<rect x="903" y="190" width="267" height="200" rx="12" fill="#f5f3ff" stroke="#7c3aed" stroke-width="1.6"/>
+<rect x="919" y="206" width="90" height="24" rx="12" fill="#7c3aed"/>
+<text x="964.0" y="223" text-anchor="middle" font-size="12" font-weight="700" fill="#ffffff">Ch. 4 · 5</text>
+<text x="919" y="258" font-size="18" font-weight="700" fill="#0f172a">Collaborative filtering</text>
+<text x="919" y="280" font-size="12.5" font-weight="600" fill="#7c3aed">Memory-based + matrix factorisation</text>
+<text x="919" y="310" font-size="12.5" fill="#334155">KNN, NMF, SVD and co-clustering on</text>
+<text x="919" y="328" font-size="12.5" fill="#334155">the rating matrix</text>
+<text x="919" y="374" font-size="11.5" fill="#64748b" font-style="italic">scikit-learn · Surprise</text>
+<rect x="30" y="414" width="267" height="200" rx="12" fill="#fff7ed" stroke="#ea580c" stroke-width="1.6"/>
+<rect x="46" y="430" width="74" height="24" rx="12" fill="#ea580c"/>
+<text x="83.0" y="447" text-anchor="middle" font-size="12" font-weight="700" fill="#ffffff">Ch. 6</text>
+<text x="46" y="482" font-size="18" font-weight="700" fill="#0f172a">Hybrid</text>
+<text x="46" y="504" font-size="12.5" font-weight="600" fill="#ea580c">Content + collaborative</text>
+<text x="46" y="534" font-size="12.5" fill="#334155">LightFM combines interactions with</text>
+<text x="46" y="552" font-size="12.5" fill="#334155">user and item features</text>
+<text x="46" y="598" font-size="11.5" fill="#64748b" font-style="italic">LightFM</text>
+<rect x="321" y="414" width="267" height="200" rx="12" fill="#f5f3ff" stroke="#7c3aed" stroke-width="1.6"/>
+<rect x="337" y="430" width="74" height="24" rx="12" fill="#7c3aed"/>
+<text x="374.0" y="447" text-anchor="middle" font-size="12" font-weight="700" fill="#ffffff">Ch. 7</text>
+<text x="337" y="482" font-size="18" font-weight="700" fill="#0f172a">Clustering</text>
+<text x="337" y="504" font-size="12.5" font-weight="600" fill="#7c3aed">Segments and product groups</text>
+<text x="337" y="534" font-size="12.5" fill="#334155">K-Means and hierarchical clusters on</text>
+<text x="337" y="552" font-size="12.5" fill="#334155">customers and descriptions</text>
+<text x="337" y="598" font-size="11.5" fill="#64748b" font-style="italic">scikit-learn · NLTK</text>
+<rect x="612" y="414" width="267" height="200" rx="12" fill="#fff7ed" stroke="#ea580c" stroke-width="1.6"/>
+<rect x="628" y="430" width="74" height="24" rx="12" fill="#ea580c"/>
+<text x="665.0" y="447" text-anchor="middle" font-size="12" font-weight="700" fill="#ffffff">Ch. 9</text>
+<text x="628" y="482" font-size="18" font-weight="700" fill="#0f172a">Deep learning</text>
+<text x="628" y="504" font-size="12.5" font-weight="600" fill="#ea580c">Neural Collaborative Filtering</text>
+<text x="628" y="534" font-size="12.5" fill="#334155">A neural network learns user–item</text>
+<text x="628" y="552" font-size="12.5" fill="#334155">interactions</text>
+<text x="628" y="598" font-size="11.5" fill="#64748b" font-style="italic">TensorFlow · Recommenders</text>
+<rect x="903" y="414" width="267" height="200" rx="12" fill="#fff7ed" stroke="#ea580c" stroke-width="1.6"/>
+<rect x="919" y="430" width="78" height="24" rx="12" fill="#ea580c"/>
+<text x="958.0" y="447" text-anchor="middle" font-size="12" font-weight="700" fill="#ffffff">Ch. 10</text>
+<text x="919" y="482" font-size="18" font-weight="700" fill="#0f172a">Graph-based</text>
+<text x="919" y="504" font-size="12.5" font-weight="600" fill="#ea580c">Relationships as a graph</text>
+<text x="919" y="534" font-size="12.5" fill="#334155">Customers, orders and products</text>
+<text x="919" y="552" font-size="12.5" fill="#334155">stored and queried in Neo4j</text>
+<text x="919" y="598" font-size="11.5" fill="#64748b" font-style="italic">Neo4j · py2neo</text>
+<path d="M40,650 L1160,650" stroke="#475569" stroke-width="1.8" marker-end="url(#a)"/>
+<text x="40" y="640" font-size="12" fill="#475569">simpler · fewer data requirements</text>
+<text x="1160" y="640" text-anchor="end" font-size="12" fill="#475569">more personalised · more data and compute</text>
+<rect x="40" y="692" width="18" height="14" rx="3" fill="#eff6ff" stroke="#2563eb" stroke-width="1.5"/><text x="66" y="704" font-size="12" fill="#475569">Behaviour-based</text>
+<rect x="260" y="692" width="18" height="14" rx="3" fill="#ecfdf5" stroke="#059669" stroke-width="1.5"/><text x="286" y="704" font-size="12" fill="#475569">Content-based</text>
+<rect x="480" y="692" width="18" height="14" rx="3" fill="#f5f3ff" stroke="#7c3aed" stroke-width="1.5"/><text x="506" y="704" font-size="12" fill="#475569">Learned from interactions</text>
+<rect x="700" y="692" width="18" height="14" rx="3" fill="#fff7ed" stroke="#ea580c" stroke-width="1.5"/><text x="726" y="704" font-size="12" fill="#475569">Combined / advanced</text>
+</svg>

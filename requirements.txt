@@ -1,0 +1,32 @@
+# Core
+numpy
+pandas
+scipy
+scikit-learn
+matplotlib
+seaborn
+openpyxl
+wordcloud
+networkx
+mlxtend
+nltk
+
+# Content-based (chapter 3)
+gensim
+
+# Collaborative filtering (chapter 5)
+scikit-surprise
+
+# Hybrid (chapter 6) - may need Python 3.9 or 3.10
+lightfm
+
+# Deep learning (chapter 9)
+tensorflow
+recommenders[gpu]  # Microsoft Recommenders; optional
+
+# Graph (chapter 10) - also needs a running Neo4j database
+neo4j
+neo4jupyter
+py2neo
+
+jupyter
