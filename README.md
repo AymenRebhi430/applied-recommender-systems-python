@@ -12,11 +12,7 @@
 
 </div>
 
-> **Attribution.** This repository is a fork of the official code for the book
 > [*Applied Recommender Systems with Python*](https://link.springer.com/book/10.1007/978-1-4842-8954-9)
-> by **Akshay Kulkarni, Adarsha Shivananda, Anoosh Kulkarni and V Adithya Krishnan** (Apress, 2023).
-> The notebooks and datasets are the authors' work and remain under their [license](LICENSE.txt).
-> What I added are the guides in this README and in [`docs/`](docs/), written while learning the topic.
 > If you want the book, please [get it from the publisher](https://link.springer.com/book/10.1007/978-1-4842-8954-9).
 
 ---
