@@ -106,6 +106,5 @@ Things that will trip you up when you run the notebooks, so you can save time:
 └── README.md
 ```
 
-## License and credits
 
-The code and data are © 2023 Akshay Kulkarni, Adarsha Shivananda, Anoosh Kulkarni and V Adithya Krishnan, under the license in [LICENSE.txt](LICENSE.txt), which allows personal use and learning and does **not** allow commercial reuse or reuse in educational materials without permission from the copyright holders. Please read it before reusing anything. The documentation I added is my own writing.
+
