@@ -1,6 +1,7 @@
 ﻿Freeware License, some rights reserved
 
-Copyright (c) 2023 Akshay Kulkarni, Adarsha Shivananda, Anoosh Kulkarni, V Adithya Krishnan
+Copyright (c) 2024 Aymen Rebhi 
+
 
 Permission is hereby granted, free of charge, to anyone obtaining a copy 
 of this software and associated documentation files (the "Software"), 
